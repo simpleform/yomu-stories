@@ -1,0 +1,262 @@
+{
+  "id": "coffee",
+  "title": "いつもの席",
+  "titleKana": "いつものせき",
+  "english": "The Usual Seat",
+  "synopsis": "Every Saturday I save a seat by the window for a friend.",
+  "tags": [
+    "Cafe",
+    "Friendship"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Saturday morning",
+      "lines": [
+        [
+          "Every Saturday I go to a little café.",
+          [
+            "毎週",
+            "まいしゅう",
+            "every week"
+          ],
+          [
+            "土曜日",
+            "どようび",
+            "Saturday"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "小さな",
+            "ちいさな",
+            "little"
+          ],
+          [
+            "喫茶店",
+            "きっさてん",
+            "café"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "I go"
+          ]
+        ],
+        [
+          "I sit by the window.",
+          [
+            "窓",
+            "まど",
+            "window"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "そば",
+            "",
+            "beside"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "座ります",
+            "すわります",
+            "sit down"
+          ]
+        ],
+        [
+          "I order a coffee.",
+          [
+            "コーヒー",
+            "",
+            "coffee"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "頼みます",
+            "たのみます",
+            "order"
+          ]
+        ],
+        [
+          "I leave the seat next to me open.",
+          [
+            "隣",
+            "となり",
+            "next to me"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "席",
+            "せき",
+            "seat"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "空けておきます",
+            "あけておきます",
+            "leave open"
+          ]
+        ],
+        [
+          "My friend always comes at ten.",
+          [
+            "友達",
+            "ともだち",
+            "friend"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "いつも",
+            "",
+            "always"
+          ],
+          [
+            "十時",
+            "じゅうじ",
+            "ten o’clock"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "来ます",
+            "きます",
+            "comes"
+          ]
+        ],
+        [
+          "Today my friend is a little late.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "少し",
+            "すこし",
+            "a little"
+          ],
+          [
+            "遅い",
+            "おそい",
+            "late"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ],
+        [
+          "At last, a white cat comes in.",
+          [
+            "やっと",
+            "",
+            "at last"
+          ],
+          [
+            "白い",
+            "しろい",
+            "white"
+          ],
+          [
+            "猫",
+            "ねこ",
+            "cat"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "入ってきます",
+            "はいってきます",
+            "comes in"
+          ]
+        ],
+        [
+          "My friend curls up on the chair next to me.",
+          [
+            "友達",
+            "ともだち",
+            "friend"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "隣",
+            "となり",
+            "next to me"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "椅子",
+            "いす",
+            "chair"
+          ],
+          [
+            "で",
+            "",
+            "on"
+          ],
+          [
+            "丸くなります",
+            "まるくなります",
+            "curls up"
+          ]
+        ]
+      ]
+    }
+  ]
+}

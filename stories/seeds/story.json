@@ -1,0 +1,359 @@
+{
+  "id": "seeds",
+  "title": "小さな庭",
+  "titleKana": "ちいさなにわ",
+  "english": "A Tiny Garden",
+  "synopsis": "Grandma sends a letter with three little surprises inside.",
+  "tags": [
+    "Family",
+    "Nature"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A letter",
+      "lines": [
+        [
+          "A letter arrives from my grandmother.",
+          [
+            "祖母",
+            "そぼ",
+            "my grandmother"
+          ],
+          [
+            "から",
+            "",
+            "from"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "届きます",
+            "とどきます",
+            "arrives"
+          ]
+        ],
+        [
+          "There are three seeds inside the envelope.",
+          [
+            "封筒",
+            "ふうとう",
+            "envelope"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "中",
+            "なか",
+            "inside"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "種",
+            "たね",
+            "seeds"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "三つ",
+            "みっつ",
+            "three"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "I don’t have a garden at home.",
+          [
+            "うち",
+            "",
+            "my home"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "庭",
+            "にわ",
+            "garden"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "ありません",
+            "",
+            "there is none"
+          ]
+        ],
+        [
+          "But I have a big pot.",
+          [
+            "でも",
+            "",
+            "but"
+          ],
+          [
+            "大きい",
+            "おおきい",
+            "big"
+          ],
+          [
+            "植木鉢",
+            "うえきばち",
+            "plant pot"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "I plant the seeds in the pot.",
+          [
+            "植木鉢",
+            "うえきばち",
+            "plant pot"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "種",
+            "たね",
+            "seeds"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "まきます",
+            "",
+            "sow"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "The first flower",
+      "lines": [
+        [
+          "I water them every morning.",
+          [
+            "毎朝",
+            "まいあさ",
+            "every morning"
+          ],
+          [
+            "水",
+            "みず",
+            "water"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "やります",
+            "",
+            "give to the plants"
+          ]
+        ],
+        [
+          "A week later, three little shoots come up.",
+          [
+            "一週間後",
+            "いっしゅうかんご",
+            "a week later"
+          ],
+          [
+            "小さな",
+            "ちいさな",
+            "little"
+          ],
+          [
+            "芽",
+            "め",
+            "shoots"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "三つ",
+            "みっつ",
+            "three"
+          ],
+          [
+            "出ます",
+            "でます",
+            "sprout"
+          ]
+        ],
+        [
+          "In summer, yellow flowers bloom.",
+          [
+            "夏",
+            "なつ",
+            "summer"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "黄色い",
+            "きいろい",
+            "yellow"
+          ],
+          [
+            "花",
+            "はな",
+            "flowers"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "咲きます",
+            "さきます",
+            "bloom"
+          ]
+        ],
+        [
+          "I take a picture of my little garden.",
+          [
+            "小さな",
+            "ちいさな",
+            "little"
+          ],
+          [
+            "庭",
+            "にわ",
+            "garden"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "写真",
+            "しゃしん",
+            "photo"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "撮ります",
+            "とります",
+            "take a photo"
+          ]
+        ],
+        [
+          "This time I send Grandma a letter.",
+          [
+            "今度",
+            "こんど",
+            "this time"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "祖母",
+            "そぼ",
+            "my grandmother"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "送ります",
+            "おくります",
+            "send"
+          ]
+        ]
+      ]
+    }
+  ]
+}

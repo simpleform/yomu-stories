@@ -1,0 +1,649 @@
+{
+  "id": "piano",
+  "title": "となりのピアノ",
+  "titleKana": "となりのピアノ",
+  "english": "The Piano Next Door",
+  "synopsis": "A familiar tune stops halfway through every evening. One day I decide to play the rest.",
+  "tags": [
+    "Music",
+    "Neighbors"
+  ],
+  "format": 1,
+  "level": "N4",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Six o’clock",
+      "lines": [
+        [
+          "I live in an old apartment building.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "古い",
+            "ふるい",
+            "old"
+          ],
+          [
+            "アパート",
+            "",
+            "apartment building"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "住んでいます",
+            "すんでいます",
+            "live"
+          ]
+        ],
+        [
+          "Every evening at six, I hear a piano.",
+          [
+            "毎日",
+            "まいにち",
+            "every day"
+          ],
+          [
+            "夕方",
+            "ゆうがた",
+            "evening"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "六時",
+            "ろくじ",
+            "six o’clock"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "ピアノ",
+            "",
+            "piano"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "音",
+            "おと",
+            "sound"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "聞こえます",
+            "きこえます",
+            "I can hear"
+          ]
+        ],
+        [
+          "The sound comes from next door.",
+          [
+            "音",
+            "おと",
+            "sound"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "隣",
+            "となり",
+            "next door"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "部屋",
+            "へや",
+            "room"
+          ],
+          [
+            "から",
+            "",
+            "from"
+          ],
+          [
+            "聞こえます",
+            "きこえます",
+            "I can hear"
+          ]
+        ],
+        [
+          "It’s a song I love.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "好きな",
+            "すきな",
+            "favorite"
+          ],
+          [
+            "曲",
+            "きょく",
+            "tune"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ],
+        [
+          "I often sing along quietly.",
+          [
+            "よく",
+            "",
+            "often"
+          ],
+          [
+            "小さな",
+            "ちいさな",
+            "little"
+          ],
+          [
+            "声",
+            "こえ",
+            "voice"
+          ],
+          [
+            "で",
+            "",
+            "in"
+          ],
+          [
+            "一緒に",
+            "いっしょに",
+            "along with it"
+          ],
+          [
+            "歌います",
+            "うたいます",
+            "sing"
+          ]
+        ],
+        [
+          "But the music always stops in the middle.",
+          [
+            "でも",
+            "",
+            "but"
+          ],
+          [
+            "音楽",
+            "おんがく",
+            "music"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "いつも",
+            "",
+            "always"
+          ],
+          [
+            "途中",
+            "とちゅう",
+            "halfway"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "止まります",
+            "とまります",
+            "stops"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "An answer",
+      "lines": [
+        [
+          "I have a piano too.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "部屋",
+            "へや",
+            "room"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "も",
+            "",
+            "too"
+          ],
+          [
+            "ピアノ",
+            "",
+            "piano"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "I haven’t played in a long time.",
+          [
+            "長い間",
+            "ながいあいだ",
+            "for a long time"
+          ],
+          [
+            "弾いていません",
+            "ひいていません",
+            "haven’t played"
+          ]
+        ],
+        [
+          "Today the music stops at the same place again.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "も",
+            "",
+            "again"
+          ],
+          [
+            "同じ",
+            "おなじ",
+            "same"
+          ],
+          [
+            "ところ",
+            "",
+            "place"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "音楽",
+            "おんがく",
+            "music"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "止まります",
+            "とまります",
+            "stops"
+          ]
+        ],
+        [
+          "I sit down at my piano.",
+          [
+            "ピアノ",
+            "",
+            "piano"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "前",
+            "まえ",
+            "front"
+          ],
+          [
+            "に",
+            "",
+            "in front"
+          ],
+          [
+            "座ります",
+            "すわります",
+            "sit down"
+          ]
+        ],
+        [
+          "I slowly play the rest of the tune.",
+          [
+            "ゆっくり",
+            "",
+            "slowly"
+          ],
+          [
+            "曲",
+            "きょく",
+            "tune"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "続き",
+            "つづき",
+            "the rest"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "弾きます",
+            "ひきます",
+            "play"
+          ]
+        ],
+        [
+          "I hear clapping from next door.",
+          [
+            "隣",
+            "となり",
+            "next door"
+          ],
+          [
+            "から",
+            "",
+            "from"
+          ],
+          [
+            "拍手",
+            "はくしゅ",
+            "applause"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "聞こえます",
+            "きこえます",
+            "I can hear"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-3",
+      "title": "Sunday",
+      "lines": [
+        [
+          "On Sunday morning, the doorbell rings.",
+          [
+            "日曜日",
+            "にちようび",
+            "Sunday"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "朝",
+            "あさ",
+            "morning"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "ベル",
+            "",
+            "doorbell"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "鳴ります",
+            "なります",
+            "rings"
+          ]
+        ],
+        [
+          "A little girl is standing at the door.",
+          [
+            "玄関",
+            "げんかん",
+            "entrance"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "小さな",
+            "ちいさな",
+            "little"
+          ],
+          [
+            "女の子",
+            "おんなのこ",
+            "girl"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "立っています",
+            "たっています",
+            "is standing"
+          ]
+        ],
+        [
+          "She’s holding some sheet music.",
+          [
+            "楽譜",
+            "がくふ",
+            "sheet music"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "持っています",
+            "もっています",
+            "is holding"
+          ]
+        ],
+        [
+          "We sit side by side at the piano.",
+          [
+            "二人",
+            "ふたり",
+            "the two of us"
+          ],
+          [
+            "で",
+            "",
+            "together"
+          ],
+          [
+            "ピアノ",
+            "",
+            "piano"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "前",
+            "まえ",
+            "front"
+          ],
+          [
+            "に",
+            "",
+            "in front"
+          ],
+          [
+            "並んで",
+            "ならんで",
+            "side by side"
+          ],
+          [
+            "座ります",
+            "すわります",
+            "sit down"
+          ]
+        ],
+        [
+          "She plays the first part.",
+          [
+            "女の子",
+            "おんなのこ",
+            "girl"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "最初",
+            "さいしょ",
+            "the beginning"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "部分",
+            "ぶぶん",
+            "part"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "弾きます",
+            "ひきます",
+            "play"
+          ]
+        ],
+        [
+          "Today we play the whole song together.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "一緒に",
+            "いっしょに",
+            "together"
+          ],
+          [
+            "最後",
+            "さいご",
+            "the end"
+          ],
+          [
+            "まで",
+            "",
+            "until"
+          ],
+          [
+            "弾きます",
+            "ひきます",
+            "play"
+          ]
+        ]
+      ]
+    }
+  ]
+}

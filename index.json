@@ -2,6 +2,119 @@
   "schema": 2,
   "stories": [
     {
+      "id": "bus",
+      "title": "海までのバス",
+      "titleKana": "うみまでのバス",
+      "english": "The Bus to the Sea",
+      "synopsis": "Two friends take the wrong bus and find a different way to see the sea.",
+      "level": "N5",
+      "chapters": 2,
+      "sha256": "a8e85faa042e45f68c59c8087238817950d95fdb867aa6e1342d1c0e559f88bb",
+      "tags": [
+        "Travel",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "coffee",
+      "title": "いつもの席",
+      "titleKana": "いつものせき",
+      "english": "The Usual Seat",
+      "synopsis": "Every Saturday I save a seat by the window for a friend.",
+      "level": "N5",
+      "chapters": 1,
+      "sha256": "8a3bedf973365e967024fe749d52cc0ffcc11161a3bb7916832cf9008ec37a03",
+      "tags": [
+        "Cafe",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "island",
+      "title": "島の郵便屋さん",
+      "titleKana": "しまのゆうびんやさん",
+      "english": "The Island Mail Carrier",
+      "synopsis": "A summer job, a bicycle, and a letter addressed to a house that no longer exists.",
+      "level": "N4",
+      "chapters": 4,
+      "sha256": "feab6d01939ef516f37cd68a5a3f1db86eac8d9ca0512f69326cace8889a71b4",
+      "tags": [
+        "Mystery",
+        "Travel",
+        "Family"
+      ]
+    },
+    {
+      "id": "moon",
+      "title": "二つの月",
+      "titleKana": "ふたつのつき",
+      "english": "Two Moons",
+      "synopsis": "On a quiet night, a frog makes a moon disappear.",
+      "level": "N5",
+      "chapters": 1,
+      "sha256": "0d73779de306194f40f3f17c5268717d4e543d8cb3a7ffd55f60cb58e63a33a1",
+      "tags": [
+        "Nature",
+        "Night"
+      ]
+    },
+    {
+      "id": "piano",
+      "title": "となりのピアノ",
+      "titleKana": "となりのピアノ",
+      "english": "The Piano Next Door",
+      "synopsis": "A familiar tune stops halfway through every evening. One day I decide to play the rest.",
+      "level": "N4",
+      "chapters": 3,
+      "sha256": "37d2699894ec636b23204ef8a69c0aa6c88b1c4e1c220004231b83aec66dacb5",
+      "tags": [
+        "Music",
+        "Neighbors"
+      ]
+    },
+    {
+      "id": "seeds",
+      "title": "小さな庭",
+      "titleKana": "ちいさなにわ",
+      "english": "A Tiny Garden",
+      "synopsis": "Grandma sends a letter with three little surprises inside.",
+      "level": "N5",
+      "chapters": 2,
+      "sha256": "2a43ac5db905f9a3fff0ef9a5269d1f6ba05195ee238474a12d7c30ba45b907e",
+      "tags": [
+        "Family",
+        "Nature"
+      ]
+    },
+    {
+      "id": "socks",
+      "title": "赤い靴下",
+      "titleKana": "あかいくつした",
+      "english": "Red Socks",
+      "synopsis": "It’s time for school, but one sock is missing.",
+      "level": "N5",
+      "chapters": 1,
+      "sha256": "a88d1b32e5fd0368c9e504b59bdca033d26aea13e7d556f279a6164788aa1668",
+      "tags": [
+        "Family",
+        "Humor"
+      ]
+    },
+    {
+      "id": "toast",
+      "title": "朝のパン",
+      "titleKana": "あさのパン",
+      "english": "Toast for Two",
+      "synopsis": "Breakfast is ready. Someone else thinks so too.",
+      "level": "N5",
+      "chapters": 1,
+      "sha256": "56b4aa573496524810ebe63fd6b629b8430db55bfe7a8080050471f085d23d3e",
+      "tags": [
+        "Food",
+        "Humor"
+      ]
+    },
+    {
       "id": "train",
       "title": "電車の中で",
       "titleKana": "でんしゃのなかで",

@@ -1,0 +1,880 @@
+{
+  "id": "island",
+  "title": "島の郵便屋さん",
+  "titleKana": "しまのゆうびんやさん",
+  "english": "The Island Mail Carrier",
+  "synopsis": "A summer job, a bicycle, and a letter addressed to a house that no longer exists.",
+  "tags": [
+    "Mystery",
+    "Travel",
+    "Family"
+  ],
+  "format": 1,
+  "level": "N4",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Summer work",
+      "lines": [
+        [
+          "My uncle lives on a small island.",
+          [
+            "おじ",
+            "",
+            "my uncle"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "小さな",
+            "ちいさな",
+            "little"
+          ],
+          [
+            "島",
+            "しま",
+            "island"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "住んでいます",
+            "すんでいます",
+            "live"
+          ]
+        ],
+        [
+          "He works at the post office.",
+          [
+            "おじ",
+            "",
+            "my uncle"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "郵便局",
+            "ゆうびんきょく",
+            "post office"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "働いています",
+            "はたらいています",
+            "works"
+          ]
+        ],
+        [
+          "I visit him during summer vacation.",
+          [
+            "夏休み",
+            "なつやすみ",
+            "summer vacation"
+          ],
+          [
+            "に",
+            "",
+            "during"
+          ],
+          [
+            "おじ",
+            "",
+            "my uncle"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "家",
+            "いえ",
+            "home"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "I go"
+          ]
+        ],
+        [
+          "Today I’m helping my uncle.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "おじ",
+            "",
+            "my uncle"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "手伝います",
+            "てつだいます",
+            "help"
+          ]
+        ],
+        [
+          "We put the letters in the basket of a bicycle.",
+          [
+            "自転車",
+            "じてんしゃ",
+            "bicycle"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "かご",
+            "",
+            "basket"
+          ],
+          [
+            "に",
+            "",
+            "into"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "入れます",
+            "いれます",
+            "put"
+          ]
+        ],
+        [
+          "We leave the post office at nine.",
+          [
+            "九時",
+            "くじ",
+            "nine o’clock"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "郵便局",
+            "ゆうびんきょく",
+            "post office"
+          ],
+          [
+            "を",
+            "",
+            "marks the place we leave"
+          ],
+          [
+            "出ます",
+            "でます",
+            "leave"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "The last letter",
+      "lines": [
+        [
+          "First we go to the fish shop.",
+          [
+            "まず",
+            "",
+            "first"
+          ],
+          [
+            "魚屋",
+            "さかなや",
+            "fish shop"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "I go"
+          ]
+        ],
+        [
+          "Next we go to the school.",
+          [
+            "次に",
+            "つぎに",
+            "next"
+          ],
+          [
+            "学校",
+            "がっこう",
+            "school"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "I go"
+          ]
+        ],
+        [
+          "Only one letter is left in the basket.",
+          [
+            "かご",
+            "",
+            "basket"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "一通だけ",
+            "いっつうだけ",
+            "just one letter"
+          ],
+          [
+            "残っています",
+            "のこっています",
+            "remains"
+          ]
+        ],
+        [
+          "It’s a letter for Mr. Tanaka.",
+          [
+            "田中さん",
+            "たなかさん",
+            "Mr. Tanaka"
+          ],
+          [
+            "へ",
+            "",
+            "to"
+          ],
+          [
+            "の",
+            "",
+            "links the recipient to the letter"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ],
+        [
+          "I look at the address.",
+          [
+            "住所",
+            "じゅうしょ",
+            "address"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "見ます",
+            "みます",
+            "look at"
+          ]
+        ],
+        [
+          "It’s near the old bridge.",
+          [
+            "古い",
+            "ふるい",
+            "old"
+          ],
+          [
+            "橋",
+            "はし",
+            "bridge"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "近く",
+            "ちかく",
+            "nearby"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-3",
+      "title": "By the bridge",
+      "lines": [
+        [
+          "There isn’t a single house near the bridge.",
+          [
+            "橋",
+            "はし",
+            "bridge"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "近く",
+            "ちかく",
+            "nearby"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "家",
+            "いえ",
+            "house"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "一軒も",
+            "いっけんも",
+            "not even one house"
+          ],
+          [
+            "ありません",
+            "",
+            "there is none"
+          ]
+        ],
+        [
+          "There’s just one big tree.",
+          [
+            "大きな",
+            "おおきな",
+            "big"
+          ],
+          [
+            "木",
+            "き",
+            "tree"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "一本だけ",
+            "いっぽんだけ",
+            "just one tree"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "My uncle stops his bicycle.",
+          [
+            "おじ",
+            "",
+            "my uncle"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "自転車",
+            "じてんしゃ",
+            "bicycle"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "止めます",
+            "とめます",
+            "stops"
+          ]
+        ],
+        [
+          "Long ago there was a house here.",
+          [
+            "昔",
+            "むかし",
+            "long ago"
+          ],
+          [
+            "ここ",
+            "",
+            "here"
+          ],
+          [
+            "に",
+            "",
+            "in this place"
+          ],
+          [
+            "家",
+            "いえ",
+            "house"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "ありました",
+            "",
+            "there was"
+          ]
+        ],
+        [
+          "Mr. Tanaka lives on a boat now.",
+          [
+            "田中さん",
+            "たなかさん",
+            "Mr. Tanaka"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "今",
+            "いま",
+            "now"
+          ],
+          [
+            "船",
+            "ふね",
+            "boat"
+          ],
+          [
+            "で",
+            "",
+            "on"
+          ],
+          [
+            "暮らしています",
+            "くらしています",
+            "lives"
+          ]
+        ],
+        [
+          "We walk down to the sea.",
+          [
+            "海",
+            "うみ",
+            "the sea"
+          ],
+          [
+            "まで",
+            "",
+            "as far as"
+          ],
+          [
+            "歩きます",
+            "あるきます",
+            "walk"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-4",
+      "title": "A blue boat",
+      "lines": [
+        [
+          "There’s a blue boat under the bridge.",
+          [
+            "橋",
+            "はし",
+            "bridge"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "下",
+            "した",
+            "underneath"
+          ],
+          [
+            "に",
+            "",
+            "under"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "船",
+            "ふね",
+            "boat"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "An elderly man is fishing on the boat.",
+          [
+            "おじいさん",
+            "",
+            "an elderly man"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "船",
+            "ふね",
+            "boat"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "上",
+            "うえ",
+            "top"
+          ],
+          [
+            "で",
+            "",
+            "on"
+          ],
+          [
+            "魚",
+            "さかな",
+            "fish"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "釣っています",
+            "つっています",
+            "is fishing for"
+          ]
+        ],
+        [
+          "My uncle calls Mr. Tanaka’s name.",
+          [
+            "おじ",
+            "",
+            "my uncle"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "田中さん",
+            "たなかさん",
+            "Mr. Tanaka"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "名前",
+            "なまえ",
+            "name"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "呼びます",
+            "よびます",
+            "calls out"
+          ]
+        ],
+        [
+          "The man waves to us.",
+          [
+            "おじいさん",
+            "",
+            "an elderly man"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "手",
+            "て",
+            "hand"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "振ります",
+            "ふります",
+            "waves"
+          ]
+        ],
+        [
+          "I hand him the letter.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "田中さん",
+            "たなかさん",
+            "Mr. Tanaka"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "渡します",
+            "わたします",
+            "hand over"
+          ]
+        ],
+        [
+          "It’s a letter from his grandchild.",
+          [
+            "お孫さん",
+            "おまごさん",
+            "his grandchild"
+          ],
+          [
+            "から",
+            "",
+            "from"
+          ],
+          [
+            "の",
+            "",
+            "links the sender to the letter"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ],
+        [
+          "He reads it three times.",
+          [
+            "田中さん",
+            "たなかさん",
+            "Mr. Tanaka"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "手紙",
+            "てがみ",
+            "letter"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "三回",
+            "さんかい",
+            "three times"
+          ],
+          [
+            "読みます",
+            "よみます",
+            "reads"
+          ]
+        ],
+        [
+          "Then he shows us a photo of his grandchild.",
+          [
+            "それから",
+            "",
+            "then"
+          ],
+          [
+            "私たち",
+            "わたしたち",
+            "us"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "お孫さん",
+            "おまごさん",
+            "his grandchild"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "写真",
+            "しゃしん",
+            "photo"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "見せてくれます",
+            "みせてくれます",
+            "kindly shows us"
+          ]
+        ]
+      ]
+    }
+  ]
+}

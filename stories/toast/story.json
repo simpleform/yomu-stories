@@ -1,0 +1,125 @@
+{
+  "id": "toast",
+  "title": "朝のパン",
+  "titleKana": "あさのパン",
+  "english": "Toast for Two",
+  "synopsis": "Breakfast is ready. Someone else thinks so too.",
+  "tags": [
+    "Food",
+    "Humor"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Two slices",
+      "lines": [
+        [
+          "I toast two slices of bread.",
+          [
+            "パン",
+            "",
+            "bread"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "二枚",
+            "にまい",
+            "two slices"
+          ],
+          [
+            "焼きます",
+            "やきます",
+            "toast"
+          ]
+        ],
+        [
+          "I put some jam on one slice.",
+          [
+            "一枚",
+            "いちまい",
+            "one slice"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "ジャム",
+            "",
+            "jam"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "塗ります",
+            "ぬります",
+            "spread"
+          ]
+        ],
+        [
+          "I go to get some milk.",
+          [
+            "牛乳",
+            "ぎゅうにゅう",
+            "milk"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "取りに",
+            "とりに",
+            "to get"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "I go"
+          ]
+        ],
+        [
+          "My dog is eating the other slice.",
+          [
+            "犬",
+            "いぬ",
+            "the dog"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "もう一枚",
+            "もういちまい",
+            "the other slice"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "食べています",
+            "たべています",
+            "is eating"
+          ]
+        ]
+      ]
+    }
+  ]
+}

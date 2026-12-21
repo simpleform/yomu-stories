@@ -1,0 +1,140 @@
+{
+  "id": "socks",
+  "title": "赤い靴下",
+  "titleKana": "あかいくつした",
+  "english": "Red Socks",
+  "synopsis": "It’s time for school, but one sock is missing.",
+  "tags": [
+    "Family",
+    "Humor"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "A matching pair",
+      "lines": [
+        [
+          "I can only find one red sock.",
+          [
+            "赤い",
+            "あかい",
+            "red"
+          ],
+          [
+            "靴下",
+            "くつした",
+            "sock"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "一つしか",
+            "ひとつしか",
+            "only one"
+          ],
+          [
+            "ありません",
+            "",
+            "there is no more than that"
+          ]
+        ],
+        [
+          "I look under the bed.",
+          [
+            "ベッド",
+            "",
+            "bed"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "下",
+            "した",
+            "underneath"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "見ます",
+            "みます",
+            "look at"
+          ]
+        ],
+        [
+          "My little brother is laughing.",
+          [
+            "弟",
+            "おとうと",
+            "my younger brother"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "笑っています",
+            "わらっています",
+            "is laughing"
+          ]
+        ],
+        [
+          "There’s a red sock on his right hand.",
+          [
+            "弟",
+            "おとうと",
+            "my younger brother"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "右手",
+            "みぎて",
+            "right hand"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "赤い",
+            "あかい",
+            "red"
+          ],
+          [
+            "靴下",
+            "くつした",
+            "sock"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ]
+      ]
+    }
+  ]
+}

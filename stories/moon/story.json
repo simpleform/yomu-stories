@@ -1,0 +1,191 @@
+{
+  "id": "moon",
+  "title": "二つの月",
+  "titleKana": "ふたつのつき",
+  "english": "Two Moons",
+  "synopsis": "On a quiet night, a frog makes a moon disappear.",
+  "tags": [
+    "Nature",
+    "Night"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "By the pond",
+      "lines": [
+        [
+          "There is a round moon in the sky.",
+          [
+            "空",
+            "そら",
+            "sky"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "丸い",
+            "まるい",
+            "round"
+          ],
+          [
+            "月",
+            "つき",
+            "moon"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "出ています",
+            "でています",
+            "is out"
+          ]
+        ],
+        [
+          "I can see a moon in the pond too.",
+          [
+            "池",
+            "いけ",
+            "pond"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "も",
+            "",
+            "too"
+          ],
+          [
+            "月",
+            "つき",
+            "moon"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "見えます",
+            "みえます",
+            "is visible"
+          ]
+        ],
+        [
+          "A little frog jumps into the pond.",
+          [
+            "小さい",
+            "ちいさい",
+            "little"
+          ],
+          [
+            "カエル",
+            "",
+            "frog"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "池",
+            "いけ",
+            "pond"
+          ],
+          [
+            "に",
+            "",
+            "into"
+          ],
+          [
+            "飛び込みます",
+            "とびこみます",
+            "jumps in"
+          ]
+        ],
+        [
+          "The moon in the pond disappears.",
+          [
+            "池",
+            "いけ",
+            "pond"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "月",
+            "つき",
+            "moon"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "消えます",
+            "きえます",
+            "disappears"
+          ]
+        ],
+        [
+          "I wait a little.",
+          [
+            "少し",
+            "すこし",
+            "a little"
+          ],
+          [
+            "待ちます",
+            "まちます",
+            "I wait"
+          ]
+        ],
+        [
+          "Now I can see two moons again.",
+          [
+            "また",
+            "",
+            "again"
+          ],
+          [
+            "月",
+            "つき",
+            "moon"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "二つ",
+            "ふたつ",
+            "two"
+          ],
+          [
+            "見えます",
+            "みえます",
+            "is visible"
+          ]
+        ]
+      ]
+    }
+  ]
+}

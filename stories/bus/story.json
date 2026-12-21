@@ -1,0 +1,365 @@
+{
+  "id": "bus",
+  "title": "海までのバス",
+  "titleKana": "うみまでのバス",
+  "english": "The Bus to the Sea",
+  "synopsis": "Two friends take the wrong bus and find a different way to see the sea.",
+  "tags": [
+    "Travel",
+    "Friendship"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The blue bus",
+      "lines": [
+        [
+          "Today I’m going to the beach with a friend.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "友達",
+            "ともだち",
+            "friend"
+          ],
+          [
+            "と",
+            "",
+            "with"
+          ],
+          [
+            "海",
+            "うみ",
+            "the sea"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "I go"
+          ]
+        ],
+        [
+          "We wait for the bus in front of the station.",
+          [
+            "駅",
+            "えき",
+            "station"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "前",
+            "まえ",
+            "front"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "バス",
+            "",
+            "bus"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "待ちます",
+            "まちます",
+            "we wait for"
+          ]
+        ],
+        [
+          "A blue bus comes.",
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "バス",
+            "",
+            "bus"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "来ます",
+            "きます",
+            "comes"
+          ]
+        ],
+        [
+          "We both get on.",
+          [
+            "二人",
+            "ふたり",
+            "the two of us"
+          ],
+          [
+            "で",
+            "",
+            "together"
+          ],
+          [
+            "乗ります",
+            "のります",
+            "get on"
+          ]
+        ],
+        [
+          "I can see houses through the window.",
+          [
+            "窓",
+            "まど",
+            "window"
+          ],
+          [
+            "から",
+            "",
+            "from"
+          ],
+          [
+            "家",
+            "いえ",
+            "houses"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "見えます",
+            "みえます",
+            "is visible"
+          ]
+        ],
+        [
+          "Little by little, there are more trees.",
+          [
+            "だんだん",
+            "",
+            "gradually"
+          ],
+          [
+            "木",
+            "き",
+            "trees"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "多くなります",
+            "おおくなります",
+            "become more numerous"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "The last stop",
+      "lines": [
+        [
+          "The bus stops on a mountain.",
+          [
+            "バス",
+            "",
+            "bus"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "山",
+            "やま",
+            "mountain"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "上",
+            "うえ",
+            "top"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "止まります",
+            "とまります",
+            "stops"
+          ]
+        ],
+        [
+          "This is the last stop.",
+          [
+            "ここ",
+            "",
+            "here"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "終点",
+            "しゅうてん",
+            "last stop"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ],
+        [
+          "We took the wrong bus.",
+          [
+            "バス",
+            "",
+            "bus"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "間違えました",
+            "まちがえました",
+            "we chose the wrong one"
+          ]
+        ],
+        [
+          "My friend points to the right.",
+          [
+            "友達",
+            "ともだち",
+            "friend"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "右",
+            "みぎ",
+            "the right"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "指さします",
+            "ゆびさします",
+            "points to"
+          ]
+        ],
+        [
+          "Far away, we can see the blue sea.",
+          [
+            "遠く",
+            "とおく",
+            "the distance"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "海",
+            "うみ",
+            "the sea"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "見えます",
+            "みえます",
+            "is visible"
+          ]
+        ],
+        [
+          "We eat our lunch here.",
+          [
+            "ここ",
+            "",
+            "here"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "お弁当",
+            "おべんとう",
+            "packed lunch"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "食べます",
+            "たべます",
+            "eat"
+          ]
+        ]
+      ]
+    }
+  ]
+}
