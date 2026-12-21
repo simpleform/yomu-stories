@@ -1,0 +1,220 @@
+{
+  "id": "train",
+  "title": "電車の中で",
+  "titleKana": "でんしゃのなかで",
+  "english": "On the train",
+  "synopsis": "An empty seat, a blue hat, and a passenger who just stepped off the train.",
+  "chapters": [
+    {
+      "title": "A blue hat",
+      "lines": [
+        [
+          "I'm on a train.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks me as the topic"
+          ],
+          [
+            "電車",
+            "でんしゃ",
+            "train"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "乗っています",
+            "のっています",
+            "am riding"
+          ]
+        ],
+        [
+          "A man is sitting next to me.",
+          [
+            "隣",
+            "となり",
+            "next to me"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "男の人",
+            "おとこのひと",
+            "a man"
+          ],
+          [
+            "が",
+            "",
+            "marks who is sitting"
+          ],
+          [
+            "座っています",
+            "すわっています",
+            "is sitting"
+          ]
+        ],
+        [
+          "The man gets off at the next station.",
+          [
+            "男の人",
+            "おとこのひと",
+            "the man"
+          ],
+          [
+            "は",
+            "",
+            "marks the man as the topic"
+          ],
+          [
+            "次の",
+            "つぎの",
+            "next"
+          ],
+          [
+            "駅",
+            "えき",
+            "station"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "降ります",
+            "おります",
+            "gets off"
+          ]
+        ],
+        [
+          "There's a blue hat on the seat.",
+          [
+            "席",
+            "せき",
+            "seat"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "帽子",
+            "ぼうし",
+            "hat"
+          ],
+          [
+            "が",
+            "",
+            "marks what is there"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "I pick up the hat.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks me as the topic"
+          ],
+          [
+            "帽子",
+            "ぼうし",
+            "hat"
+          ],
+          [
+            "を",
+            "",
+            "marks what I pick up"
+          ],
+          [
+            "取ります",
+            "とります",
+            "pick up"
+          ]
+        ],
+        [
+          "I quickly hand it to the man.",
+          [
+            "すぐに",
+            "",
+            "right away"
+          ],
+          [
+            "男の人",
+            "おとこのひと",
+            "the man"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "渡します",
+            "わたします",
+            "hand it over"
+          ]
+        ],
+        [
+          "The man smiles.",
+          [
+            "男の人",
+            "おとこのひと",
+            "the man"
+          ],
+          [
+            "は",
+            "",
+            "marks the man as the topic"
+          ],
+          [
+            "にっこり",
+            "",
+            "with a warm smile"
+          ],
+          [
+            "笑います",
+            "わらいます",
+            "smiles"
+          ]
+        ]
+      ],
+      "id": "ch-1",
+      "image": "hat.webp"
+    }
+  ],
+  "format": 1,
+  "level": "N5",
+  "tags": [
+    "Travel",
+    "Everyday life"
+  ],
+  "cover": "train.webp",
+  "author": "Yomu"
+}

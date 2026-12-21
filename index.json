@@ -1,0 +1,19 @@
+{
+  "schema": 2,
+  "stories": [
+    {
+      "id": "train",
+      "title": "電車の中で",
+      "titleKana": "でんしゃのなかで",
+      "english": "On the train",
+      "synopsis": "An empty seat, a blue hat, and a passenger who just stepped off the train.",
+      "level": "N5",
+      "chapters": 1,
+      "sha256": "efeb6983f96ce99729e9c587af281dc020730ed94099771899488ad12cb30cc9",
+      "tags": [
+        "Travel",
+        "Everyday life"
+      ]
+    }
+  ]
+}
