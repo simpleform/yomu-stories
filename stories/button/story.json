@@ -1,0 +1,1303 @@
+{
+  "id": "button",
+  "title": "落としたボタン",
+  "titleKana": "おとしたボタン",
+  "english": "The Lost Button",
+  "synopsis": "One cold morning, a button is missing from my blue coat. My friend and I search the school and the library.",
+  "tags": [
+    "Everyday life",
+    "School"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "The blue coat",
+      "lines": [
+        [
+          "It is very cold this morning.",
+          [
+            "今朝",
+            "けさ",
+            "this morning"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "とても",
+            "",
+            "very"
+          ],
+          [
+            "寒い",
+            "さむい",
+            "cold"
+          ],
+          [
+            "です",
+            "",
+            "it is"
+          ]
+        ],
+        [
+          "I put on my blue coat.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "着ます",
+            "きます",
+            "put on"
+          ]
+        ],
+        [
+          "But one button is missing.",
+          [
+            "でも",
+            "",
+            "but"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "一つ",
+            "ひとつ",
+            "one"
+          ],
+          [
+            "ありません",
+            "",
+            "is missing"
+          ]
+        ],
+        [
+          "I look at the coat closely.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "よく",
+            "",
+            "closely"
+          ],
+          [
+            "見ます",
+            "みます",
+            "look at"
+          ]
+        ],
+        [
+          "Maybe I dropped it somewhere.",
+          [
+            "どこ",
+            "",
+            "where"
+          ],
+          [
+            "か",
+            "",
+            "some"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "落としました",
+            "おとしました",
+            "dropped"
+          ]
+        ],
+        [
+          "After school, I will look for it.",
+          [
+            "学校",
+            "がっこう",
+            "school"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "終わって",
+            "おわって",
+            "finishes and"
+          ],
+          [
+            "から",
+            "",
+            "after"
+          ],
+          [
+            "探します",
+            "さがします",
+            "look for"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "At school",
+      "lines": [
+        [
+          "At school, I look inside my desk.",
+          [
+            "学校",
+            "がっこう",
+            "school"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "机",
+            "つくえ",
+            "desk"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "中",
+            "なか",
+            "inside"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "見ます",
+            "みます",
+            "look"
+          ]
+        ],
+        [
+          "There is a book, a pencil and a notebook, but no button.",
+          [
+            "本",
+            "ほん",
+            "book"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "鉛筆",
+            "えんぴつ",
+            "pencil"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "ノート",
+            "",
+            "notebook"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "あります",
+            "",
+            "there are"
+          ],
+          [
+            "が",
+            "",
+            "but"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "ありません",
+            "",
+            "is not"
+          ]
+        ],
+        [
+          "My friend comes to my desk.",
+          [
+            "友達",
+            "ともだち",
+            "my friend"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "私",
+            "わたし",
+            "my"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "机",
+            "つくえ",
+            "desk"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "来ます",
+            "きます",
+            "comes"
+          ]
+        ],
+        [
+          "We look in my bag together.",
+          [
+            "二人",
+            "ふたり",
+            "the two of us"
+          ],
+          [
+            "で",
+            "",
+            "together"
+          ],
+          [
+            "私",
+            "わたし",
+            "my"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "かばん",
+            "",
+            "bag"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "中",
+            "なか",
+            "inside"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "探します",
+            "さがします",
+            "search"
+          ]
+        ],
+        [
+          "But the button cannot be found.",
+          [
+            "でも",
+            "",
+            "but"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "見つかりません",
+            "みつかりません",
+            "cannot be found"
+          ]
+        ],
+        [
+          "After school, we go to the library.",
+          [
+            "学校",
+            "がっこう",
+            "school"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "終わって",
+            "おわって",
+            "ends and"
+          ],
+          [
+            "二人",
+            "ふたり",
+            "we two"
+          ],
+          [
+            "で",
+            "",
+            "together"
+          ],
+          [
+            "図書館",
+            "としょかん",
+            "library"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "go"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-3",
+      "title": "The library",
+      "lines": [
+        [
+          "The library is quiet and big.",
+          [
+            "図書館",
+            "としょかん",
+            "library"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "静か",
+            "しずか",
+            "quiet"
+          ],
+          [
+            "で",
+            "",
+            "and"
+          ],
+          [
+            "大きい",
+            "おおきい",
+            "big"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "We look under the chairs and tables.",
+          [
+            "私",
+            "わたし",
+            "we"
+          ],
+          [
+            "たち",
+            "",
+            "plural"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "椅子",
+            "いす",
+            "chairs"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "机",
+            "つくえ",
+            "tables"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "下",
+            "した",
+            "under"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "見ます",
+            "みます",
+            "look"
+          ]
+        ],
+        [
+          "There are many books, but we still cannot find the button.",
+          [
+            "本",
+            "ほん",
+            "books"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "たくさん",
+            "",
+            "many"
+          ],
+          [
+            "あります",
+            "",
+            "there are"
+          ],
+          [
+            "が",
+            "",
+            "but"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "まだ",
+            "",
+            "still"
+          ],
+          [
+            "見つかりません",
+            "みつかりません",
+            "cannot be found"
+          ]
+        ],
+        [
+          "A woman from the library speaks to us.",
+          [
+            "図書館",
+            "としょかん",
+            "library"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "人",
+            "ひと",
+            "the woman"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "私",
+            "わたし",
+            "us"
+          ],
+          [
+            "たち",
+            "",
+            "plural"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "話します",
+            "はなします",
+            "speaks"
+          ]
+        ],
+        [
+          "Did you lose something?",
+          [
+            "何か",
+            "なにか",
+            "something"
+          ],
+          [
+            "落としました",
+            "おとしました",
+            "lost"
+          ],
+          [
+            "か",
+            "",
+            "question marker"
+          ]
+        ],
+        [
+          "She puts a small box on the table.",
+          [
+            "女の人",
+            "おんなのひと",
+            "the woman"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "小さい",
+            "ちいさい",
+            "small"
+          ],
+          [
+            "箱",
+            "はこ",
+            "box"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "机",
+            "つくえ",
+            "table"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "上",
+            "うえ",
+            "top"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "置きます",
+            "おきます",
+            "puts"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-4",
+      "title": "The box of buttons",
+      "lines": [
+        [
+          "There are many buttons in the box.",
+          [
+            "箱",
+            "はこ",
+            "box"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "中",
+            "なか",
+            "inside"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "ボタン",
+            "",
+            "buttons"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "たくさん",
+            "",
+            "many"
+          ],
+          [
+            "あります",
+            "",
+            "there are"
+          ]
+        ],
+        [
+          "There are red, white and yellow buttons.",
+          [
+            "赤",
+            "あか",
+            "red"
+          ],
+          [
+            "や",
+            "",
+            "and"
+          ],
+          [
+            "白",
+            "しろ",
+            "white"
+          ],
+          [
+            "や",
+            "",
+            "and"
+          ],
+          [
+            "黄色",
+            "きいろ",
+            "yellow"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "ボタン",
+            "",
+            "buttons"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "あります",
+            "",
+            "there are"
+          ]
+        ],
+        [
+          "I look for a blue button.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "探します",
+            "さがします",
+            "look for"
+          ]
+        ],
+        [
+          "Inside the box, there is one blue button.",
+          [
+            "箱",
+            "はこ",
+            "box"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "中",
+            "なか",
+            "inside"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "一つ",
+            "ひとつ",
+            "one"
+          ],
+          [
+            "あります",
+            "",
+            "there is"
+          ]
+        ],
+        [
+          "It is the same color as my coat.",
+          [
+            "私",
+            "わたし",
+            "my"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "と",
+            "",
+            "as"
+          ],
+          [
+            "同じ",
+            "おなじ",
+            "same"
+          ],
+          [
+            "色",
+            "いろ",
+            "color"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "I laugh and take the button.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "笑って",
+            "わらって",
+            "laugh and"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "取ります",
+            "とります",
+            "take"
+          ]
+        ],
+        [
+          "I am very happy.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "とても",
+            "",
+            "very"
+          ],
+          [
+            "嬉しい",
+            "うれしい",
+            "happy"
+          ],
+          [
+            "です",
+            "",
+            "am"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "At home",
+      "lines": [
+        [
+          "At home, my mother looks at the button.",
+          [
+            "家",
+            "いえ",
+            "home"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "母",
+            "はは",
+            "my mother"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "見ます",
+            "みます",
+            "look at"
+          ]
+        ],
+        [
+          "She brings a needle and thread.",
+          [
+            "母",
+            "はは",
+            "my mother"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "針",
+            "はり",
+            "needle"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "糸",
+            "いと",
+            "thread"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "持って来ます",
+            "もってきます",
+            "brings"
+          ]
+        ],
+        [
+          "She attaches the button to my coat.",
+          [
+            "母",
+            "はは",
+            "my mother"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "私",
+            "わたし",
+            "my"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "つけます",
+            "",
+            "attaches"
+          ]
+        ],
+        [
+          "Tomorrow I will wear the coat again.",
+          [
+            "明日",
+            "あした",
+            "tomorrow"
+          ],
+          [
+            "また",
+            "",
+            "again"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "着ます",
+            "きます",
+            "wear"
+          ]
+        ],
+        [
+          "The next morning, my friend says, ‘That coat looks nice.’",
+          [
+            "次",
+            "つぎ",
+            "next"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "朝",
+            "あさ",
+            "morning"
+          ],
+          [
+            "友達",
+            "ともだち",
+            "my friend"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "その",
+            "",
+            "that"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "いい",
+            "",
+            "nice"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ],
+          [
+            "ね",
+            "",
+            "right?"
+          ],
+          [
+            "と",
+            "",
+            "quotes the words"
+          ],
+          [
+            "言います",
+            "いいます",
+            "says"
+          ]
+        ],
+        [
+          "I say thank you and smile.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "ありがとう",
+            "",
+            "thank you"
+          ],
+          [
+            "と",
+            "",
+            "quotes the words"
+          ],
+          [
+            "言って",
+            "いって",
+            "say and"
+          ],
+          [
+            "笑います",
+            "わらいます",
+            "smile"
+          ]
+        ],
+        [
+          "The small blue button is on my coat again.",
+          [
+            "小さい",
+            "ちいさい",
+            "small"
+          ],
+          [
+            "青い",
+            "あおい",
+            "blue"
+          ],
+          [
+            "ボタン",
+            "",
+            "button"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "また",
+            "",
+            "again"
+          ],
+          [
+            "私",
+            "わたし",
+            "my"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "コート",
+            "",
+            "coat"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "あります",
+            "",
+            "is"
+          ]
+        ]
+      ]
+    }
+  ]
+}

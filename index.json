@@ -16,6 +16,20 @@
       ]
     },
     {
+      "id": "button",
+      "title": "落としたボタン",
+      "titleKana": "おとしたボタン",
+      "english": "The Lost Button",
+      "synopsis": "One cold morning, a button is missing from my blue coat. My friend and I search the school and the library.",
+      "level": "N5",
+      "chapters": 5,
+      "sha256": "3bab357408a2a31d2921c1ecfc587cf364aa1e18848cfee6cc0eec3288ca2e15",
+      "tags": [
+        "Everyday life",
+        "School"
+      ]
+    },
+    {
       "id": "coffee",
       "title": "いつもの席",
       "titleKana": "いつものせき",
