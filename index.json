@@ -44,6 +44,20 @@
       ]
     },
     {
+      "id": "curry",
+      "title": "はじめてのカレー",
+      "titleKana": "はじめてのカレー",
+      "english": "My First Curry",
+      "synopsis": "On Saturday, I want to make curry for the first time. Shopping is easy, but cooking is a new adventure.",
+      "level": "N5",
+      "chapters": 3,
+      "sha256": "b1871dec75024708b27365d57a15aacb0fa3210a0f09a8843d2644b7dc13cfaa",
+      "tags": [
+        "Food",
+        "Family"
+      ]
+    },
+    {
       "id": "island",
       "title": "島の郵便屋さん",
       "titleKana": "しまのゆうびんやさん",
@@ -98,6 +112,20 @@
       "tags": [
         "Family",
         "Nature"
+      ]
+    },
+    {
+      "id": "snowman",
+      "title": "雪だるまのマフラー",
+      "titleKana": "ゆきだるまのマフラー",
+      "english": "The Snowman's Scarf",
+      "synopsis": "My sister and I build a snowman and give it a red scarf. Then the wind begins to blow.",
+      "level": "N5",
+      "chapters": 3,
+      "sha256": "ff347f21fec9da9bb7dc73cecf3616687957b669ea2bd17bc891c55e5f4f4daf",
+      "tags": [
+        "Winter",
+        "Family"
       ]
     },
     {

@@ -1,0 +1,684 @@
+{
+  "id": "curry",
+  "title": "はじめてのカレー",
+  "titleKana": "はじめてのカレー",
+  "english": "My First Curry",
+  "synopsis": "On Saturday, I want to make curry for the first time. Shopping is easy, but cooking is a new adventure.",
+  "tags": [
+    "Food",
+    "Family"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Shopping",
+      "lines": [
+        [
+          "Today is Saturday.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "土曜日",
+            "どようび",
+            "Saturday"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "My mother and I go shopping together.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "母",
+            "はは",
+            "my mother"
+          ],
+          [
+            "と",
+            "",
+            "with"
+          ],
+          [
+            "一緒に",
+            "いっしょに",
+            "together"
+          ],
+          [
+            "買い物",
+            "かいもの",
+            "shopping"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "行きます",
+            "いきます",
+            "go"
+          ]
+        ],
+        [
+          "Today I will make curry for the first time.",
+          [
+            "今日",
+            "きょう",
+            "today"
+          ],
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "初めて",
+            "はじめて",
+            "for the first time"
+          ],
+          [
+            "カレー",
+            "",
+            "curry"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "作ります",
+            "つくります",
+            "will make"
+          ]
+        ],
+        [
+          "At the shop, we buy vegetables and meat.",
+          [
+            "店",
+            "みせ",
+            "shop"
+          ],
+          [
+            "で",
+            "",
+            "at"
+          ],
+          [
+            "私",
+            "わたし",
+            "we"
+          ],
+          [
+            "たち",
+            "",
+            "plural"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "野菜",
+            "やさい",
+            "vegetables"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "肉",
+            "にく",
+            "meat"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "買います",
+            "かいます",
+            "buy"
+          ]
+        ],
+        [
+          "We also buy one box of curry roux.",
+          [
+            "カレールー",
+            "",
+            "curry roux"
+          ],
+          [
+            "も",
+            "",
+            "also"
+          ],
+          [
+            "一つ",
+            "ひとつ",
+            "one"
+          ],
+          [
+            "買います",
+            "かいます",
+            "buy"
+          ]
+        ],
+        [
+          "I carry the bag home.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "袋",
+            "ふくろ",
+            "bag"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "持って",
+            "もって",
+            "carry"
+          ],
+          [
+            "家",
+            "いえ",
+            "home"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "帰ります",
+            "かえります",
+            "go home"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "In the kitchen",
+      "lines": [
+        [
+          "In the kitchen, I wash the vegetables.",
+          [
+            "台所",
+            "だいどころ",
+            "kitchen"
+          ],
+          [
+            "で",
+            "",
+            "in"
+          ],
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "野菜",
+            "やさい",
+            "vegetables"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "洗います",
+            "あらいます",
+            "wash"
+          ]
+        ],
+        [
+          "I cut the vegetables with a knife.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "包丁",
+            "ほうちょう",
+            "kitchen knife"
+          ],
+          [
+            "で",
+            "",
+            "with"
+          ],
+          [
+            "野菜",
+            "やさい",
+            "vegetables"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "切ります",
+            "きります",
+            "cut"
+          ]
+        ],
+        [
+          "My mother watches me carefully.",
+          [
+            "母",
+            "はは",
+            "my mother"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "私",
+            "わたし",
+            "me"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "よく",
+            "",
+            "carefully"
+          ],
+          [
+            "見ています",
+            "みています",
+            "is watching"
+          ]
+        ],
+        [
+          "I put the meat and vegetables in the pot.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "鍋",
+            "なべ",
+            "pot"
+          ],
+          [
+            "に",
+            "",
+            "into"
+          ],
+          [
+            "肉",
+            "にく",
+            "meat"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "野菜",
+            "やさい",
+            "vegetables"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "入れます",
+            "いれます",
+            "put"
+          ]
+        ],
+        [
+          "I wait until the curry is ready.",
+          [
+            "カレー",
+            "",
+            "curry"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "できる",
+            "",
+            "is ready"
+          ],
+          [
+            "まで",
+            "",
+            "until"
+          ],
+          [
+            "待ちます",
+            "まちます",
+            "wait"
+          ]
+        ],
+        [
+          "The kitchen smells very good.",
+          [
+            "台所",
+            "だいどころ",
+            "kitchen"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "とても",
+            "",
+            "very"
+          ],
+          [
+            "いい",
+            "",
+            "good"
+          ],
+          [
+            "におい",
+            "",
+            "smell"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "します",
+            "",
+            "has"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-3",
+      "title": "Dinner",
+      "lines": [
+        [
+          "In the evening, we eat curry together.",
+          [
+            "夜",
+            "よる",
+            "evening"
+          ],
+          [
+            "私",
+            "わたし",
+            "we"
+          ],
+          [
+            "たち",
+            "",
+            "plural"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "一緒に",
+            "いっしょに",
+            "together"
+          ],
+          [
+            "カレー",
+            "",
+            "curry"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "食べます",
+            "たべます",
+            "eat"
+          ]
+        ],
+        [
+          "My father says, 'It is delicious.'",
+          [
+            "父",
+            "ちち",
+            "my father"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "おいしい",
+            "",
+            "delicious"
+          ],
+          [
+            "と",
+            "",
+            "quotes the words"
+          ],
+          [
+            "言います",
+            "いいます",
+            "says"
+          ]
+        ],
+        [
+          "My mother also smiles and says it is good.",
+          [
+            "母",
+            "はは",
+            "my mother"
+          ],
+          [
+            "も",
+            "",
+            "also"
+          ],
+          [
+            "笑って",
+            "わらって",
+            "smiles and"
+          ],
+          [
+            "おいしい",
+            "",
+            "delicious"
+          ],
+          [
+            "と",
+            "",
+            "quotes the words"
+          ],
+          [
+            "言います",
+            "いいます",
+            "says"
+          ]
+        ],
+        [
+          "I am very happy.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "とても",
+            "",
+            "very"
+          ],
+          [
+            "嬉しい",
+            "うれしい",
+            "happy"
+          ],
+          [
+            "です",
+            "",
+            "am"
+          ]
+        ],
+        [
+          "Next Saturday I will make curry again.",
+          [
+            "次",
+            "つぎ",
+            "next"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "土曜日",
+            "どようび",
+            "Saturday"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "また",
+            "",
+            "again"
+          ],
+          [
+            "カレー",
+            "",
+            "curry"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "作ります",
+            "つくります",
+            "will make"
+          ]
+        ],
+        [
+          "I think cooking is fun.",
+          [
+            "料理",
+            "りょうり",
+            "cooking"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "楽しい",
+            "たのしい",
+            "fun"
+          ],
+          [
+            "と",
+            "",
+            "quotes the thought"
+          ],
+          [
+            "思います",
+            "おもいます",
+            "think"
+          ]
+        ]
+      ]
+    }
+  ]
+}

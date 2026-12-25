@@ -1,0 +1,811 @@
+{
+  "id": "snowman",
+  "title": "雪だるまのマフラー",
+  "titleKana": "ゆきだるまのマフラー",
+  "english": "The Snowman's Scarf",
+  "synopsis": "My sister and I build a snowman and give it a red scarf. Then the wind begins to blow.",
+  "tags": [
+    "Winter",
+    "Family"
+  ],
+  "format": 1,
+  "level": "N5",
+  "cover": "cover.webp",
+  "author": "Yomu",
+  "chapters": [
+    {
+      "id": "part-1",
+      "title": "Snowy morning",
+      "lines": [
+        [
+          "Last night, a lot of snow fell.",
+          [
+            "昨日",
+            "きのう",
+            "yesterday"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "夜",
+            "よる",
+            "night"
+          ],
+          [
+            "雪",
+            "ゆき",
+            "snow"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "たくさん",
+            "",
+            "a lot"
+          ],
+          [
+            "降りました",
+            "ふりました",
+            "fell"
+          ]
+        ],
+        [
+          "This morning, the town is white.",
+          [
+            "今朝",
+            "けさ",
+            "this morning"
+          ],
+          [
+            "町",
+            "まち",
+            "the town"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "白い",
+            "しろい",
+            "white"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "My sister and I make a snowman in the garden.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "と",
+            "",
+            "and"
+          ],
+          [
+            "妹",
+            "いもうと",
+            "my younger sister"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "庭",
+            "にわ",
+            "garden"
+          ],
+          [
+            "で",
+            "",
+            "in"
+          ],
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "snowman"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "作ります",
+            "つくります",
+            "make"
+          ]
+        ],
+        [
+          "The snowman is big and white.",
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "the snowman"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "大きくて",
+            "おおきくて",
+            "big and"
+          ],
+          [
+            "白い",
+            "しろい",
+            "white"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "My sister gives the snowman her red scarf.",
+          [
+            "妹",
+            "いもうと",
+            "my sister"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "the snowman"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "赤い",
+            "あかい",
+            "red"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "あげます",
+            "",
+            "gives"
+          ]
+        ],
+        [
+          "My sister is very happy.",
+          [
+            "妹",
+            "いもうと",
+            "my sister"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "とても",
+            "",
+            "very"
+          ],
+          [
+            "嬉しい",
+            "うれしい",
+            "happy"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "The night wind",
+      "lines": [
+        [
+          "At night, a strong wind blows.",
+          [
+            "夜",
+            "よる",
+            "night"
+          ],
+          [
+            "に",
+            "",
+            "at"
+          ],
+          [
+            "強い",
+            "つよい",
+            "strong"
+          ],
+          [
+            "風",
+            "かぜ",
+            "wind"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "吹きます",
+            "ふきます",
+            "blows"
+          ]
+        ],
+        [
+          "The next morning, the red scarf is not on the snowman.",
+          [
+            "次",
+            "つぎ",
+            "next"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "朝",
+            "あさ",
+            "morning"
+          ],
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "the snowman"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "赤い",
+            "あかい",
+            "red"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "ありません",
+            "",
+            "is not there"
+          ]
+        ],
+        [
+          "My sister is sad.",
+          [
+            "妹",
+            "いもうと",
+            "my sister"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "悲しい",
+            "かなしい",
+            "sad"
+          ],
+          [
+            "です",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "We look for the scarf in the garden.",
+          [
+            "私",
+            "わたし",
+            "we"
+          ],
+          [
+            "たち",
+            "",
+            "plural"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "庭",
+            "にわ",
+            "garden"
+          ],
+          [
+            "で",
+            "",
+            "in"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "探します",
+            "さがします",
+            "look for"
+          ]
+        ],
+        [
+          "But we cannot find it.",
+          [
+            "でも",
+            "",
+            "but"
+          ],
+          [
+            "マフラー",
+            "",
+            "the scarf"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "見つかりません",
+            "みつかりません",
+            "cannot be found"
+          ]
+        ],
+        [
+          "Then my sister points to a big tree.",
+          [
+            "その時",
+            "そのとき",
+            "then"
+          ],
+          [
+            "妹",
+            "いもうと",
+            "my sister"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "大きい",
+            "おおきい",
+            "big"
+          ],
+          [
+            "木",
+            "き",
+            "tree"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "指さします",
+            "ゆびさします",
+            "points to"
+          ]
+        ],
+        [
+          "The red scarf is in the tree.",
+          [
+            "赤い",
+            "あかい",
+            "red"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "木",
+            "き",
+            "tree"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "上",
+            "うえ",
+            "up in"
+          ],
+          [
+            "に",
+            "",
+            "in"
+          ],
+          [
+            "あります",
+            "",
+            "is"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "part-3",
+      "title": "Spring",
+      "lines": [
+        [
+          "My father comes to the garden.",
+          [
+            "父",
+            "ちち",
+            "my father"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "庭",
+            "にわ",
+            "garden"
+          ],
+          [
+            "に",
+            "",
+            "to"
+          ],
+          [
+            "来ます",
+            "きます",
+            "comes"
+          ]
+        ],
+        [
+          "He takes the scarf from the tree.",
+          [
+            "父",
+            "ちち",
+            "my father"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "木",
+            "き",
+            "tree"
+          ],
+          [
+            "から",
+            "",
+            "from"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "取ります",
+            "とります",
+            "takes"
+          ]
+        ],
+        [
+          "We put the scarf on the snowman again.",
+          [
+            "私",
+            "わたし",
+            "we"
+          ],
+          [
+            "たち",
+            "",
+            "plural"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "また",
+            "",
+            "again"
+          ],
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "the snowman"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "つけます",
+            "",
+            "put on"
+          ]
+        ],
+        [
+          "My sister smiles.",
+          [
+            "妹",
+            "いもうと",
+            "my sister"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "笑います",
+            "わらいます",
+            "smiles"
+          ]
+        ],
+        [
+          "Spring comes.",
+          [
+            "春",
+            "はる",
+            "spring"
+          ],
+          [
+            "が",
+            "",
+            "marks the subject"
+          ],
+          [
+            "来ます",
+            "きます",
+            "comes"
+          ]
+        ],
+        [
+          "The snowman melts.",
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "the snowman"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "溶けます",
+            "とけます",
+            "melts"
+          ]
+        ],
+        [
+          "The red scarf is on the grass.",
+          [
+            "赤い",
+            "あかい",
+            "red"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "草",
+            "くさ",
+            "grass"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "上",
+            "うえ",
+            "on top"
+          ],
+          [
+            "に",
+            "",
+            "on"
+          ],
+          [
+            "あります",
+            "",
+            "is"
+          ]
+        ],
+        [
+          "My sister says, 'Next winter, let's make a snowman again.'",
+          [
+            "妹",
+            "いもうと",
+            "my sister"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "次",
+            "つぎ",
+            "next"
+          ],
+          [
+            "の",
+            "",
+            "links the two nouns"
+          ],
+          [
+            "冬",
+            "ふゆ",
+            "winter"
+          ],
+          [
+            "また",
+            "",
+            "again"
+          ],
+          [
+            "雪だるま",
+            "ゆきだるま",
+            "snowman"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "作りましょう",
+            "つくりましょう",
+            "let's make"
+          ],
+          [
+            "と",
+            "",
+            "quotes the words"
+          ],
+          [
+            "言います",
+            "いいます",
+            "says"
+          ]
+        ],
+        [
+          "I say yes and hold the scarf.",
+          [
+            "私",
+            "わたし",
+            "I"
+          ],
+          [
+            "は",
+            "",
+            "marks the topic"
+          ],
+          [
+            "はい",
+            "",
+            "yes"
+          ],
+          [
+            "と",
+            "",
+            "quotes the word"
+          ],
+          [
+            "言って",
+            "いって",
+            "say and"
+          ],
+          [
+            "マフラー",
+            "",
+            "scarf"
+          ],
+          [
+            "を",
+            "",
+            "marks the object"
+          ],
+          [
+            "持ちます",
+            "もちます",
+            "hold"
+          ]
+        ]
+      ]
+    }
+  ]
+}
